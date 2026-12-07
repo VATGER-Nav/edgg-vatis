@@ -1,6 +1,7 @@
 name: Update Serial and Create Release
 
 on:
+  workflow_dispatch: 
   push:
     branches:
       - main
