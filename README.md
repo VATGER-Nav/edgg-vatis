@@ -27,4 +27,4 @@ NOTAM Presets are used to set the departure frequency and additional information
 For issues with this configuration, please open an issue on GitHub or contact the EDGG-Nav team.
 
 ## Editing data
-Only edit the [`vATIS Profile - EDGG D-ATIS Development.json`](https://github.com/VATGER-Nav/edgg-vatis/blob/main/vATIS%20Profile%20-%20EDGG%20D-ATIS%20Development.json) file within the dev branch! This file will not receive any automatic updates. The release file is generated out of the development file after merging the "dev branch" into the "main branch". All update information are added automatically.
+Only edit the [`vATIS Profile - EDGG D-ATIS Development.json`](https://github.com/VATGER-Nav/edgg-vatis/blob/main/vATIS%20Profile%20-%20EDGG%20D-ATIS%20Development.json) file! This file will not receive any automatic updates. The release file is generated out of the development file. All update information are added automatically.
